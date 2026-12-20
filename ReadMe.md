@@ -111,7 +111,7 @@ Analysed **1,470 employee records** through 30+ MySQL queries, Python statistica
 <tr>
 <td width="50%" valign="top">
 
-[**5. Job Application Tracker **](https://github.com/pradeepv777/Job-Application-Tracker)
+[**5. Job Application Tracker**](https://github.com/pradeepv777/Job-Application-Tracker)
 
 `FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `Docker` `JWT`
 
