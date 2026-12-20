@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋, I'm Pradeep Pediredla</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Hello+there!;Building+Machine+Learning+projects;" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Hello+there!;Always+learning;" />
 </p>
 
 <p align="center">
