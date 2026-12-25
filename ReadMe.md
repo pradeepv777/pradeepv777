@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋, I'm Pradeep Pediredla</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Hello+there!;Always+learning;" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Backend+Engineer+%26+Applied+AI;FastAPI+%C2%B7+PostgreSQL+%C2%B7+RAG+Systems;" />
 </p>
 
 <p align="center">
@@ -14,12 +14,11 @@
 ### About Me
 
 - B.Tech in **Artificial Intelligence**, Anurag University, Hyderabad (2022-2026)
-- Developed a **Real-time CCTV Anomaly Detection system** at NRSC-ISRO using YOLOv8 pose estimation and 3D ResNet on live CCTV camera feeds
-- Built a **SegNet-based marine oil spill detector** on SAR satellite imagery
-- Built a **Retail Demand Forecasting and Promotion Analysis** project using LightGBM, classical time-series models and statistical analysis
-- Analysed **1,470 employee records** to uncover workforce, attrition, and compensation insights using MySQL and Power BI
-- Built a **Job Application Tracker REST API** using FastAPI, PostgreSQL, and JWT authentication with secure file uploads and analytics features
-- Analysed **4.4M Uber pickup records** to identify demand patterns across time, dispatch bases, and geographic density
+- Focused on **backend engineering and applied AI**: building reliable APIs, real-time systems, and safe LLM-powered tools
+- Built **JobLog**, a full-stack job search workspace with FastAPI, PostgreSQL, React 19, Kanban workflows, PDF resume management, and ATS keyword checks
+- Built **LiveMD**, a real-time Markdown editor using FastAPI WebSockets with client-side end-to-end encryption
+- Built **InsightSQL**, a conversational Text-to-SQL engine with a `sqlglot` AST read-only sandbox, BM25 schema retrieval, and bounded execution
+- Built a **SegNet-based marine oil spill detector** on SAR satellite imagery using PyTorch (PALSAR and Sentinel-1)
 
 ---
 
@@ -27,31 +26,28 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/>
+  <br/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Alembic-6BA81E?style=for-the-badge"/>
+  <br/>
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RAG_%26_LLMs-111827?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
   <br/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-  
-  <br/>
-
-  <img src="https://img.shields.io/badge/LightGBM-2C8C84?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Statsmodels-4051B5?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-  <img src="https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge"/>
-  <br/>
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white"/>
   <img src="https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
 </p>
 
 ---
@@ -63,71 +59,45 @@
 <tr>
 <td width="50%" valign="top">
 
-[**1. Marine Oil Spill Detection**](https://github.com/pradeepv777/marine-oil-spill-detection)
+[**1. JobLog - Job Search Workspace**](https://github.com/pradeepv777/Job-Application-Tracker)
+
+`FastAPI` `PostgreSQL` `SQLAlchemy` `React 19` `TypeScript` `Docker`
+
+A private full-stack workspace for tracking job applications, interview rounds, tailored PDF resumes, ATS keyword checks, and pipeline analytics with a Table and Kanban view, `Ctrl+K` palette, and JWT auth.
+
+</td>
+
+<td width="50%" valign="top">
+
+[**2. LiveMD - Real-Time Markdown Editor**](https://github.com/pradeepv777/LiveMD)
+
+`Python` `FastAPI` `WebSockets` `JavaScript` `E2E Encryption`
+
+Collaborative Markdown editor with live WebSocket sync, Mermaid diagram previews, and client-side end-to-end encryption where the decryption key stays solely in the URL fragment (`#<key>`).
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+[**3. InsightSQL - Conversational Text-to-SQL**](https://github.com/pradeepv777/InsightSQL)
+
+`Python` `Groq` `sqlglot` `BM25 RAG` `SQL`
+
+Translates natural language business questions into safe SQL using Groq inference, a `sqlglot` AST read-only sandbox, BM25 schema-aware retrieval, multi-turn memory, and bounded query timeouts.
+
+</td>
+
+<td width="50%" valign="top">
+
+[**4. Marine Oil Spill Detection (SegNet)**](https://github.com/pradeepv777/Oilspill_DetectionSegNet)
 
 `Python` `PyTorch` `SAR Satellite Data`
 
 SegNet-based segmentation model detecting oil spills in ocean SAR imagery using PALSAR and Sentinel-1 data. Evaluated on 1,615 image-mask pairs.
 
 **88.65% Accuracy · 77.17% F1 · 62.82% IoU · 94.04% Specificity**
-
-</td>
-
-<td width="50%" valign="top">
-
-[**2. CCTV-Based Anomaly Detection**](https://github.com/pradeepv777/cctv-anomaly-detection)
-
-`Python` `PyTorch` `OpenCV` `YOLOv8`
-
-Real-time multi-camera surveillance pipeline developed at NRSC-ISRO on live CCTV camera feeds using YOLOv8-pose for person tracking and a 3D ResNet-18 feature-distance model for anomaly detection.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-[**3. Retail Demand Forecasting & Promotion Analysis**](https://github.com/pradeepv777/retail-demand-forecasting)
-
-`Python` `Pandas` `LightGBM` `Statsmodels` `Docker`
-
-Compared 5 forecasting models on Rossmann retail sales using a chronological 60-day test set. LightGBM achieved **71.15% lower MAE** and **70.71% lower RMSE** than SARIMA.
-
-Engineered lag, rolling, calendar and promotion features for demand forecasting and Analysed promotion-sales relationships across **844K open-store records** and **1,115 stores** using OLS regression.
-
-</td>
-
-<td width="50%" valign="top">
-
-[**4. Employee Workforce Analysis**](https://github.com/pradeepv777/employee-workforce-analysis)
-
-`Python` `MySQL` `Power BI` 
-
-Analysed **1,470 employee records** through 30+ MySQL queries, Python statistical tests, and logistic regression to identify workforce and attrition drivers. Found overtime employees had **4.6× higher** attrition risk and compensation gaps by role and tenure.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-[**5. Job Application Tracker**](https://github.com/pradeepv777/Job-Application-Tracker)
-
-`FastAPI` `PostgreSQL` `SQLAlchemy` `Alembic` `Docker` `JWT`
-
-A REST API for managing job applications, interviews, resume uploads and analytics. Implemented JWT authentication, secure file uploads, pagination, filtering, Docker containerization, Alembic database migrations, and structured analytics dashboards.
-
-</td>
-
-<td width="50%" valign="top">
-
-[**6. Uber Trip Operations and Demand Analysis**](https://github.com/pradeepv777/uber-trip-operations-demand-analysis)
-
-`Python` `Pandas` `Matplotlib`
-
-Analysed **4.4M Uber pickup records** from NYC (April-September 2014), covering data cleaning, feature engineering, and demand analysis.
-
-Identified **80.2% pickup growth**, peak demand at **17:00**, and visualized monthly, hourly, weekday, base-level, and geographic demand patterns.
 
 </td>
 </tr>
