@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋, I'm Pradeep Pediredla</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Backend+Engineer+%26+Applied+AI;FastAPI+%C2%B7+PostgreSQL+%C2%B7+RAG+Systems;" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=650&lines=Hello+there!;Backend+Engineer+and+Applied+AI;" />
 </p>
 
 <p align="center">
@@ -14,11 +14,11 @@
 ### About Me
 
 - B.Tech in **Artificial Intelligence**, Anurag University, Hyderabad (2022-2026)
-- Focused on **backend engineering and applied AI**: building reliable APIs, real-time systems, and safe LLM-powered tools
+- Focused on **backend engineering and applied AI**: building reliable APIs, real-time systems and web application
 - Built **JobLog**, a full-stack job search workspace with FastAPI, PostgreSQL, React 19, Kanban workflows, PDF resume management, and ATS keyword checks
 - Built **LiveMD**, a real-time Markdown editor using FastAPI WebSockets with client-side end-to-end encryption
 - Built **InsightSQL**, a conversational Text-to-SQL engine with a `sqlglot` AST read-only sandbox, BM25 schema retrieval, and bounded execution
-- Built a **SegNet-based marine oil spill detector** on SAR satellite imagery using PyTorch (PALSAR and Sentinel-1)
+- Built a **SegNet-based marine oil spill detector** on SAR satellite imagery using PyTorch (PALSAR and Sentinel-1 satellite data)
 
 ---
 
