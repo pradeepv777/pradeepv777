@@ -79,7 +79,7 @@ A private full-stack workspace for tracking job applications, interview rounds, 
 
 `Python` `FastAPI` `WebSockets` `JavaScript` `E2E Encryption`
 
-Collaborative Markdown editor with live WebSocket sync, Mermaid diagram previews, and client-side end-to-end encryption where the decryption key stays solely in the URL fragment (`#<key>`).
+Collaborative Markdown editor with live WebSocket sync and client-side end-to-end encryption where the server only stores ciphertext.
 
 </td>
 </tr>
