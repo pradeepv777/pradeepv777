@@ -59,7 +59,7 @@
 <tr>
 <td width="50%" valign="top">
 
-[**1. JobLog - Job Search Workspace**](https://github.com/pradeepv777/Job-Application-Tracker)
+[**1. JobLog - Job Search Workspace**](https://github.com/pradeepv777/Job-Application-Tracker) · [Live](https://job-application-tracker-frontend-tjrm.onrender.com)
 
 `FastAPI` `PostgreSQL` `SQLAlchemy` `React 19` `TypeScript` `Docker`
 
@@ -69,7 +69,7 @@ A private full-stack workspace for tracking job applications, interview rounds, 
 
 <td width="50%" valign="top">
 
-[**2. LiveMD - Real-Time Markdown Editor**](https://github.com/pradeepv777/LiveMD)
+[**2. LiveMD - Real-Time Markdown Editor**](https://github.com/pradeepv777/LiveMD) · [Live](https://livemd-7yal.onrender.com)
 
 `Python` `FastAPI` `WebSockets` `JavaScript` `E2E Encryption`
 
@@ -81,7 +81,7 @@ Collaborative Markdown editor with live WebSocket sync, Mermaid diagram previews
 <tr>
 <td width="50%" valign="top">
 
-[**3. InsightSQL - Conversational Text-to-SQL**](https://github.com/pradeepv777/InsightSQL)
+[**3. InsightSQL - Conversational Text-to-SQL**](https://github.com/pradeepv777/InsightSQL) · [Live](https://insight-sql-rose.vercel.app)
 
 `Python` `Groq` `sqlglot` `BM25 RAG` `SQL`
 
