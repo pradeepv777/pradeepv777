@@ -59,7 +59,7 @@
 <td width="50%" valign="top">
 
 <p>
-<a href="https://job-application-tracker-frontend-tjrm.onrender.com"><img align="right" src="https://img.shields.io/badge/Live_Demo-2F81F7?style=flat-square" alt="Live Demo"/></a>
+<a href="https://joblog-p1xm.onrender.com"><img align="right" src="https://img.shields.io/badge/Live_Demo-2F81F7?style=flat-square" alt="Live Demo"/></a>
 <a href="https://github.com/pradeepv777/JobLog"><strong>1. JobLog - Job Application Manager</strong></a>
 </p>
 
