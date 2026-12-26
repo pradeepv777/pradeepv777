@@ -15,7 +15,7 @@
 
 - B.Tech in **Artificial Intelligence**, Anurag University, Hyderabad (2022-2026)
 - Focused on **backend engineering and applied AI**: building reliable APIs, real-time systems and web applications
-- Built **JobLog**, a full-stack job search workspace with FastAPI, PostgreSQL, React 19, Kanban workflows, PDF resume management, and ATS keyword checks
+- Built **JobLog**, an application manager workspace with FastAPI, PostgreSQL, React 19, Kanban workflows, PDF resume management, and analytics
 - Built **LiveMD**, a real-time Markdown editor using FastAPI WebSockets with client-side end-to-end encryption
 - Built **InsightSQL**, a conversational Text-to-SQL engine with a `sqlglot` AST read-only sandbox, BM25 schema retrieval, and bounded execution
 - Built a **SegUNet-based marine oil spill detector** on SAR satellite imagery using PyTorch (PALSAR and Sentinel-1 data), outperforming Otsu, SegNet, and U-Net
